@@ -12,21 +12,11 @@ From the repository root:
 ./scripts/install.sh
 ```
 
-The installer:
-
-1. installs the `llama` binary via [llama.app](https://llama.app);
-2. downloads the Qwen2.5-3B-Instruct Q4_K_M model to `~/.local/share/revlang/model.gguf`;
-3. builds `revlang` and installs it to `~/.local/bin/revlang`.
-
-Ensure `~/.local/bin` is on your `PATH`; the installer warns you if it is not. Re-running is safe, and `--force` re-downloads the model and rebuilds the binary. Run `./scripts/install.sh --help` for all options.
-
-To uninstall:
+### Uninstall:
 
 ```bash
 ./scripts/uninstall.sh
 ```
-
-This removes the global binary, the local build artifact, and the model. The shared `llama` binary is kept by default; add `--llama` to remove it as well. Use `--dry-run` to preview removals.
 
 ### Run
 
